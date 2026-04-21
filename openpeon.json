@@ -1,0 +1,140 @@
+{
+  "cesp_version": "1.0",
+  "name": "retro-id-soft-peonpack",
+  "display_name": "Retro IDsoftware Peon Pack",
+  "version": "1.0.0",
+  "description": "Iconic sounds from Wolfenstein 3D, DOOM, and Hexen. Pure 90s PC gaming nostalgia with German voice lines, demonic growls, and action-packed effects.",
+  "author": {
+    "name": "Mykle Law",
+    "github": "elkym"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "mixed",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/GRTNGS1.WAV",
+          "label": "Greetings mortal!"
+        },
+        {
+          "file": "sounds/GUTENTAGSND.WAV",
+          "label": "Guten Tag!"
+        },
+        {
+          "file": "sounds/door-open.wav",
+          "label": "Door opens"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/STRONG1.WAV",
+          "label": "Are you strong enough(?)"
+        },
+        {
+          "file": "sounds/FACE1.WAV",
+          "label": "Face it!"
+        },
+        {
+          "file": "sounds/PUSHWALLSND.WAV",
+          "label": "Push wall secret found"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/PIECE1.WAV",
+          "label": "Weapon piece collected"
+        },
+        {
+          "file": "sounds/teleport.wav",
+          "label": "Teleport complete"
+        },
+        {
+          "file": "sounds/PUSHWALLSND.WAV",
+          "label": "Push wall secret found"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/READY1.WAV",
+          "label": "Are you ready to die?"
+        },
+        {
+          "file": "sounds/BLOOD1.WAV",
+          "label": "My servants can smell your blood, human."
+        },
+        {
+          "file": "sounds/generic-demon-activity.wav",
+          "label": "Demon growl"
+        },
+        {
+          "file": "sounds/OWL.WAV",
+          "label": "Owl hoot"
+        },
+        {
+          "file": "sounds/LEBENSND.WAV",
+          "label": "Mein leben!"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/MAYBE1.WAV",
+          "label": "Then again, maybe not."
+        },
+        {
+          "file": "sounds/SCHUTZADSND.WAV",
+          "label": "Schutzstaffel!"
+        },
+        {
+          "file": "sounds/EINESND.WAV",
+          "label": "Eine kleiner Amerikaner!"
+        },
+        {
+          "file": "sounds/WRSHIP1.WAV",
+          "label": "Worship me and I may yet be merciful."
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/icon-of-sin-sight.wav",
+          "label": "Boss awakens"
+        },
+        {
+          "file": "sounds/generic-demon-activity.wav",
+          "label": "Demon warning"
+        },
+        {
+          "file": "sounds/BLOOD1.WAV",
+          "label": "My servants can smell your blood, human."
+        }
+      ]
+    },
+    "session.end": {
+      "sounds": [
+        {
+          "file": "sounds/GAME1.WAV",
+          "label": "You have played this game too long, mortal."
+        },
+        {
+          "file": "sounds/door-close.wav",
+          "label": "Session sealed"
+        }
+      ]
+    }
+  },
+  "category_aliases": {
+    "greeting": "session.start",
+    "complete": "task.complete",
+    "error": "task.error"
+  }
+}

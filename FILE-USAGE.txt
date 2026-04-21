@@ -1,0 +1,146 @@
+# Sound File Usage Summary
+## Retro IDsoftware Peon Pack - All 20 Files Mapped
+
+═══════════════════════════════════════════════════════════════
+
+## 🚀 SESSION.START (3 sounds)
+Starting your coding session with greetings and readiness
+
+1. **GRTNGS1.WAV** - "Greetings mortal!"
+2. **GUTENTAGSND.WAV** - "Guten Tag!" (German: Good day)
+3. **door-open.wav** - Door opens
+
+═══════════════════════════════════════════════════════════════
+
+## 👍 TASK.ACKNOWLEDGE (3 sounds)
+Accepting work with confidence and strength
+
+1. **STRONG1.WAV** - "Are you strong enough(?)"
+2. **FACE1.WAV** - "Face it!"
+3. **PUSHWALLSND.WAV** - Push wall secret found
+
+═══════════════════════════════════════════════════════════════
+
+## ✅ TASK.COMPLETE (3 sounds)
+Victory! Task successfully finished
+
+1. **PIECE1.WAV** - Weapon piece collected
+2. **teleport.wav** - Teleport complete
+3. **PUSHWALLSND.WAV** - Push wall secret found (reused)
+
+═══════════════════════════════════════════════════════════════
+
+## ❌ TASK.ERROR (5 sounds)
+Something went wrong - damage and warnings
+
+1. **READY1.WAV** - "Are you ready to die?"
+2. **BLOOD1.WAV** - "My servants can smell your blood, human." 🩸
+3. **generic-demon-activity.wav** - Demon growl 👹
+4. **OWL.WAV** - Owl hoot 🦉
+5. **LEBENSND.WAV** - "Mein leben!" (German: My life!)
+
+═══════════════════════════════════════════════════════════════
+
+## ❓ INPUT.REQUIRED (4 sounds)
+Waiting for user input or decision
+
+1. **MAYBE1.WAV** - "Then again, maybe not."
+2. **SCHUTZADSND.WAV** - "Schutzstaffel!" (German: Guard/SS)
+3. **EINESND.WAV** - "Eine kleiner Amerikaner!" (German: A little American!)
+4. **WRSHIP1.WAV** - "Worship me and I may yet be merciful."
+
+═══════════════════════════════════════════════════════════════
+
+## ⚠️ RESOURCE.LIMIT (3 sounds - reused from errors)
+Rate limit or quota hit - warnings
+
+1. **icon-of-sin-sight.wav** - Boss awakens 😈
+2. **generic-demon-activity.wav** - Demon warning (reused)
+3. **BLOOD1.WAV** - "My servants can smell your blood, human." (reused)
+
+═══════════════════════════════════════════════════════════════
+
+## 🌙 SESSION.END (2 sounds)
+Ending your session
+
+1. **GAME1.WAV** - "You have played this game too long, mortal."
+2. **door-close.wav** - Session sealed
+
+═══════════════════════════════════════════════════════════════
+
+## 📊 File Reuse Strategy
+
+Some sounds appear in multiple categories for variety:
+- **PUSHWALLSND.WAV** → Used in both task.acknowledge AND task.complete
+- **generic-demon-activity.wav** → Used in both task.error AND resource.limit
+- **BLOOD1.WAV** → Used in both task.error AND resource.limit
+
+This is perfectly valid in CESP! It gives users more variety while
+making the most of your 20 classic sound files.
+
+═══════════════════════════════════════════════════════════════
+
+## 🎯 Coverage Summary
+
+✅ All 20 files used
+✅ All 6 core CESP categories covered
+✅ Bonus: session.end category included
+✅ Strategic reuse for variety
+✅ Mix of voice, action, and environmental sounds
+
+═══════════════════════════════════════════════════════════════
+
+## 🎮 Game Source Breakdown
+
+**Wolfenstein 3D (5 files):**
+- EINESND.WAV - "Eine kleiner Amerikaner!"
+- GUTENTAGSND.WAV - "Guten Tag!"
+- LEBENSND.WAV - "Mein leben!"
+- SCHUTZADSND.WAV - "Schutzstaffel!"
+- PUSHWALLSND.WAV - Push wall mechanism
+
+**DOOM/Hexen (7 files):**
+- door-open.wav - Door opening
+- door-close.wav - Door closing
+- teleport.wav - Teleportation
+- generic-demon-activity.wav - Demon growl
+- icon-of-sin-sight.wav - Icon of Sin boss
+- BLOOD1.WAV - Blood/damage sound
+- OWL.WAV - Owl creature
+
+**Hexen Voice Lines (8 files):**
+- READY1.WAV - "Are you ready to die?"
+- GRTNGS1.WAV - "Greetings mortal!"
+- GAME1.WAV - "You have played this game too long, mortal."
+- FACE1.WAV - "Face it!"
+- STRONG1.WAV - "Are you strong enough(?)"
+- MAYBE1.WAV - "Then again, maybe not."
+- PIECE1.WAV - Weapon piece collected
+- WRSHIP1.WAV - "Worship me and I may yet be merciful."
+
+═══════════════════════════════════════════════════════════════
+
+## 🗂️ Complete File Inventory (Alphabetical)
+
+1. BLOOD1.WAV - "My servants can smell your blood, human."
+2. door-close.wav - Door closing sound
+3. door-open.wav - Door opening sound
+4. EINESND.WAV - "Eine kleiner Amerikaner!"
+5. FACE1.WAV - "Face it!"
+6. GAME1.WAV - "You have played this game too long, mortal."
+7. generic-demon-activity.wav - Demon growl
+8. GRTNGS1.WAV - "Greetings mortal!"
+9. GUTENTAGSND.WAV - "Guten Tag!"
+10. icon-of-sin-sight.wav - Icon of Sin boss sight
+11. LEBENSND.WAV - "Mein leben!"
+12. MAYBE1.WAV - "Then again, maybe not."
+13. OWL.WAV - Owl hoot
+14. PIECE1.WAV - Weapon piece collected
+15. PUSHWALLSND.WAV - Push wall secret
+16. READY1.WAV - "Are you ready to die?"
+17. SCHUTZADSND.WAV - "Schutzstaffel!"
+18. STRONG1.WAV - "Are you strong enough(?)"
+19. teleport.wav - Teleportation complete
+20. WRSHIP1.WAV - "Worship me and I may yet be merciful."
+
+═══════════════════════════════════════════════════════════════
